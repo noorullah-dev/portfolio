@@ -34,7 +34,8 @@ async function htmlFiles(dir) {
   for (const entry of await readdir(dir, { withFileTypes: true })) {
     if (entry.isDirectory()) {
       if (!SKIP_DIRS.has(entry.name)) out.push(...(await htmlFiles(path.join(dir, entry.name))));
-    } else if (entry.name.endsWith('.html')) {
+    } else if (entry.name.endsWith('.html') && !/^google[0-9a-f]+\.html$/.test(entry.name)) {
+      // Google Search Console verification files are not pages.
       out.push(path.join(dir, entry.name));
     }
   }
