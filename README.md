@@ -139,14 +139,17 @@ Already set up, and `tools/check-site.mjs` keeps it honest:
 - canonical URLs, Open Graph and Twitter cards
 - JSON-LD structured data: `Person`, `WebSite`, `WebPage`, `ProfilePage`,
   `Service`, `FAQPage`, `BreadcrumbList`, `BlogPosting`, `CreativeWork`
-- `sitemap-0.xml` covering all 14 indexable pages
+- `sitemap-0.xml` covering all 14 indexable pages (update `lastmod` when you edit)
 - `robots.txt`, RSS feed at `rss.xml`, web manifest
 - redirects in `vercel.json` from the old hashed filenames
 
-**One thing to verify before launch:** the copy says "3+ years of
-experience". That came from the original site and was not independently
-verified. If it needs changing, search for `3+` and `class="counter">3<`
-across the `.html` files.
+- Google Search Console verification tag (`google-site-verification`) on every page
+- every project, number and date on the site comes from the résumé
+  (`assets/media/resume/Noor_Ullah_Resume.pdf`); no testimonials, ratings or
+  client logos are shown until real ones exist
+
+**When you get a real client review**, add it to the home page (there is no
+testimonial section any more; the template's were placeholders).
 
 ## Deploying
 

@@ -59,3 +59,155 @@
     visibility: visible !important;
   }
 }
+/* --------------------------------------------------------------------------
+   Portfolio content additions
+
+   Small pieces the theme has no component for: Font Awesome icons in place
+   of the template's design-tool logos, education icons, projects without a
+   screenshot, project category headings, and the inner-page footer bar.
+   Colours come from the theme's own variables.
+   -------------------------------------------------------------------------- */
+
+.tech-icon i {
+  font-size: 30px;
+  line-height: 1;
+  color: var(--accent-color);
+}
+
+.achievements-item-image.edu-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  aspect-ratio: 1 / 0.72;
+  border-radius: 20px;
+  background: var(--accent-secondary-color);
+}
+
+.achievements-item-image.edu-icon i {
+  font-size: 32px;
+  color: var(--accent-color);
+}
+
+.achievements-item-title p {
+  margin: 6px 0 0;
+  font-size: 16px;
+}
+
+.project-category-title {
+  font-size: 28px;
+  margin: 30px 0 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--divider-color);
+}
+
+.project-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 0.68;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(251, 54, 2, 0.35), transparent 55%),
+    var(--accent-secondary-color);
+}
+
+.project-placeholder span {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--white-color);
+}
+
+.project-item-content ul li {
+  font-size: 14px;
+}
+
+.project-links {
+  margin: 12px 0 0;
+  font-size: 16px;
+}
+
+.project-links a {
+  color: var(--accent-color);
+}
+
+.project-links a:hover {
+  text-decoration: underline;
+}
+
+.project-cta {
+  margin-top: 30px;
+  justify-content: center;
+}
+
+.footer-copyright-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px 30px;
+  margin-top: 50px;
+  padding-top: 30px;
+  border-top: 1px solid var(--divider-color);
+}
+
+.footer-copyright-bar p {
+  margin: 0;
+}
+
+.footer-social-list {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-social-list a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--divider-color);
+  color: var(--white-color);
+  transition: all 0.3s ease-in-out;
+}
+
+.footer-social-list a:hover {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.footer-contact-royal ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-contact-royal li {
+  margin-bottom: 10px;
+}
+
+.footer-contact-royal a {
+  color: inherit;
+}
+
+.footer-contact-royal a:hover {
+  color: var(--accent-color);
+}
+
+/* Project cards: the theme's aspect-ratio rule loses to the image's own
+   width/height, so desktop screenshots rendered as tall, zoomed crops. */
+.page-projects .project-item-image figure,
+.page-projects .project-item-image figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+}
